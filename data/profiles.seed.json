@@ -1,0 +1,482 @@
+[
+  {
+    "id": "prof_01",
+    "name": "Aarav Sharma",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80",
+    "bio": "Building indie apps by day, hunting the best filter coffee by evening. Always down for spontaneous night drives.",
+    "cityOrCollege": "IIT Madras \u2022 Chennai",
+    "interests": [
+      "Indie Hacking",
+      "Filter Coffee",
+      "Night Drives",
+      "F1"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_02",
+    "name": "Meera Nair",
+    "age": 20,
+    "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+    "bio": "Design student obsessed with typography, thrift stores, and rooftop acoustic sessions.",
+    "cityOrCollege": "NID \u2022 Ahmedabad",
+    "interests": [
+      "UI/UX",
+      "Thrifting",
+      "Acoustic Guitar",
+      "Film Photography"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_03",
+    "name": "Rohan Verma",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+    "bio": "Half marathon runner, full-time biryani enthusiast. Tell me your go-to comfort movie.",
+    "cityOrCollege": "BITS Pilani \u2022 Goa",
+    "interests": [
+      "Running",
+      "Biryani",
+      "A24 Films",
+      "Chess"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_04",
+    "name": "Ananya Iyer",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80",
+    "bio": "Psychology major who reads tarot ironically and sci-fi seriously. Looking for museum & matcha buddies.",
+    "cityOrCollege": "Ashoka University \u2022 Sonipat",
+    "interests": [
+      "Sci-Fi Books",
+      "Matcha",
+      "Art Museums",
+      "Journaling"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_05",
+    "name": "Kabir Malhotra",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+    "bio": "Product designer in Bengaluru. I rate cities by their bookstore-to-taco ratio.",
+    "cityOrCollege": "Bengaluru",
+    "interests": [
+      "Product Design",
+      "Bookstores",
+      "Tacos",
+      "Badminton"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_06",
+    "name": "Diya Kulkarni",
+    "age": 20,
+    "photo": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80",
+    "bio": "Classical dancer turned synth-pop producer. Will make you a hyper-specific Spotify playlist.",
+    "cityOrCollege": "SRCC \u2022 Delhi University",
+    "interests": [
+      "Music Production",
+      "Playlists",
+      "Dance",
+      "Cold Brew"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_07",
+    "name": "Vivaan Joshi",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80",
+    "bio": "Distributed systems nerd who spends weekends bouldering and failing at sourdough.",
+    "cityOrCollege": "IIIT Hyderabad",
+    "interests": [
+      "Bouldering",
+      "Sourdough",
+      "Rust",
+      "Stand-up Comedy"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_08",
+    "name": "Tara Deshmukh",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80",
+    "bio": "Architecture student fueled by espresso and late-night studio critiques. Dog person always.",
+    "cityOrCollege": "CEPT University \u2022 Ahmedabad",
+    "interests": [
+      "Architecture",
+      "Espresso",
+      "Golden Retrievers",
+      "Sketching"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_09",
+    "name": "Ishaan Kapoor",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80",
+    "bio": "Amateur astrophotographer & campus quiz club captain. Ask me about Saturn's rings.",
+    "cityOrCollege": "IIT Bombay \u2022 Mumbai",
+    "interests": [
+      "Astrophotography",
+      "Quizzing",
+      "Trekking",
+      "Ramen"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_10",
+    "name": "Sana Siddiqui",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80",
+    "bio": "Journalism undergrad collecting vinyl records and weird trivia. Marine Drive sunsets > everything.",
+    "cityOrCollege": "St. Xavier's \u2022 Mumbai",
+    "interests": [
+      "Vinyl Records",
+      "Journalism",
+      "Sunsets",
+      "Street Food"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_11",
+    "name": "Devansh Rao",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80",
+    "bio": "Fintech analyst by weekday, street-food photographer on weekends. Always down for table tennis.",
+    "cityOrCollege": "Hyderabad",
+    "interests": [
+      "Table Tennis",
+      "Photography",
+      "Irani Chai",
+      "Podcasts"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_12",
+    "name": "Nandini Menon",
+    "age": 20,
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80",
+    "bio": "Biotech student who talks to stray cats and bakes brown-butter cookies at 2 AM.",
+    "cityOrCollege": "Manipal Institute of Technology",
+    "interests": [
+      "Baking",
+      "Cats",
+      "Beach Walks",
+      "Board Games"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_13",
+    "name": "Arjun Mehta",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=800&q=80",
+    "bio": "Varsity basketball, lo-fi beats, and overly competitive Catan nights.",
+    "cityOrCollege": "VIT Vellore",
+    "interests": [
+      "Basketball",
+      "Catan",
+      "Lo-Fi",
+      "Sneakers"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_14",
+    "name": "Kavya Reddy",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80",
+    "bio": "CS + Philosophy double minor. Trying to visit every independent cafe in South India.",
+    "cityOrCollege": "NIT Trichy",
+    "interests": [
+      "Cafe Hopping",
+      "Philosophy",
+      "Open Source",
+      "Badminton"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_15",
+    "name": "Siddharth Bose",
+    "age": 24,
+    "photo": "https://images.unsplash.com/photo-1513956589380-bad6acb9b9d4?auto=format&fit=crop&w=800&q=80",
+    "bio": "Sound engineer & indie gig regular. I know the best momo spot in every neighborhood.",
+    "cityOrCollege": "Kolkata",
+    "interests": [
+      "Live Gigs",
+      "Sound Design",
+      "Momos",
+      "Cycling"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_16",
+    "name": "Riya Chawla",
+    "age": 20,
+    "photo": "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=80",
+    "bio": "Economics major, pottery beginner, and serial over-packer for weekend trips.",
+    "cityOrCollege": "Lady Shri Ram College \u2022 Delhi",
+    "interests": [
+      "Pottery",
+      "Road Trips",
+      "Economics",
+      "Gelato"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_17",
+    "name": "Nikhil Subramanian",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=800&q=80",
+    "bio": "Robotics team lead. Will happily debate Dune vs Interstellar for two hours straight.",
+    "cityOrCollege": "IIT Kanpur",
+    "interests": [
+      "Robotics",
+      "Cinema",
+      "Swimming",
+      "Filter Coffee"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_18",
+    "name": "Zoya Khan",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=80",
+    "bio": "Fashion communication student who loves flea markets, poetry slams, and spicy ramen.",
+    "cityOrCollege": "NIFT \u2022 Bengaluru",
+    "interests": [
+      "Editorial Styling",
+      "Poetry",
+      "Ramen",
+      "Flea Markets"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_19",
+    "name": "Pranav Hegde",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=800&q=80",
+    "bio": "Backend engineer in Pune. Weekend treks in the Sahyadris and late-night Mario Kart.",
+    "cityOrCollege": "Pune",
+    "interests": [
+      "Sahyadri Treks",
+      "Mario Kart",
+      "Go",
+      "Vada Pav"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_20",
+    "name": "Aditi Kulkarni",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80",
+    "bio": "Law student who unwinds with watercolor painting and 90s Bollywood soundtracks.",
+    "cityOrCollege": "NLSIU \u2022 Bengaluru",
+    "interests": [
+      "Watercolor",
+      "90s Bollywood",
+      "Debate",
+      "Crosswords"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_21",
+    "name": "Yashvardhan Singh",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=800&q=80",
+    "bio": "Motorsport fan, amateur barista, and permanent hostel Maggi chef.",
+    "cityOrCollege": "IIT Roorkee",
+    "interests": [
+      "Motorsport",
+      "Latte Art",
+      "Football",
+      "Travel"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_22",
+    "name": "Shreya Ghosh",
+    "age": 20,
+    "photo": "https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=800&q=80",
+    "bio": "Literature undergrad. Looking for someone to swap book annotations and bookstore recommendations.",
+    "cityOrCollege": "Jadavpur University \u2022 Kolkata",
+    "interests": [
+      "Literature",
+      "Book Clubs",
+      "Chai",
+      "Theater"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_23",
+    "name": "Harshil Patel",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1530268729831-4b0b9e170218?auto=format&fit=crop&w=800&q=80",
+    "bio": "Building climate-tech hardware. Love pickleball, Gujarati snacks, and stargazing.",
+    "cityOrCollege": "IIT Gandhinagar",
+    "interests": [
+      "Pickleball",
+      "Hardware",
+      "Stargazing",
+      "Street Food"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_24",
+    "name": "Neha Bhatia",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1514315384763-ba401779410f?auto=format&fit=crop&w=800&q=80",
+    "bio": "Data science major who rates dates by playlist compatibility and pani puri spice tolerance.",
+    "cityOrCollege": "DTU \u2022 New Delhi",
+    "interests": [
+      "Data Viz",
+      "Pani Puri",
+      "Indie Rock",
+      "Pilates"
+    ],
+    "hasLikedCurrentUser": true
+  },
+  {
+    "id": "prof_25",
+    "name": "Karan Gill",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=800&q=80",
+    "bio": "Documentary filmmaker & cyclist. Always carrying a 35mm point-and-shoot.",
+    "cityOrCollege": "Chandigarh",
+    "interests": [
+      "Documentaries",
+      "35mm Film",
+      "Cycling",
+      "Cold Coffee"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_26",
+    "name": "Pooja Hegde-Rao",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80",
+    "bio": "Marine biology enthusiast, scuba certified, and chronic thriller reader.",
+    "cityOrCollege": "Christ University \u2022 Bengaluru",
+    "interests": [
+      "Scuba Diving",
+      "Thrillers",
+      "Ocean Conservation",
+      "Sushi"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_27",
+    "name": "Aditya Sengupta",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?auto=format&fit=crop&w=800&q=80",
+    "bio": "Quant intern by day, jazz keyboardist by night. Let's grab dosas after midnight.",
+    "cityOrCollege": "IIT Kharagpur",
+    "interests": [
+      "Jazz Piano",
+      "Midnight Dosas",
+      "Math Puzzles",
+      "Tennis"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_28",
+    "name": "Simran Kaur",
+    "age": 20,
+    "photo": "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=800&q=80",
+    "bio": "Illustration major designing stickers and zines. Perpetually hunting for good iced matcha.",
+    "cityOrCollege": "Srishti Manipal \u2022 Bengaluru",
+    "interests": [
+      "Illustration",
+      "Zines",
+      "Iced Matcha",
+      "K-Dramas"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_29",
+    "name": "Varun Nambiar",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?auto=format&fit=crop&w=800&q=80",
+    "bio": "Surfer & renewable energy engineer. Weekend coastal drives down ECR.",
+    "cityOrCollege": "Chennai",
+    "interests": [
+      "Surfing",
+      "Clean Energy",
+      "Road Trips",
+      "Seafood"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_30",
+    "name": "Trisha Chatterjee",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+    "bio": "Computational linguistics nerd. Fluent in 4 languages and 12 board games.",
+    "cityOrCollege": "IIIT Delhi",
+    "interests": [
+      "Languages",
+      "Board Games",
+      "NLP",
+      "Dim Sum"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_31",
+    "name": "Mihir Deshpande",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=800&q=80",
+    "bio": "Quizzer, rock climber, and proud owner of too many houseplants.",
+    "cityOrCollege": "COEP \u2022 Pune",
+    "interests": [
+      "Rock Climbing",
+      "Houseplants",
+      "Trivia",
+      "Craft Soda"
+    ],
+    "hasLikedCurrentUser": false
+  },
+  {
+    "id": "prof_32",
+    "name": "Ira Mathur",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1526510747491-58f928ec870f?auto=format&fit=crop&w=800&q=80",
+    "bio": "Film studies minor hosting weekly backyard projector nights.",
+    "cityOrCollege": "FLAME University \u2022 Pune",
+    "interests": [
+      "Cinema",
+      "Backyard Screenings",
+      "Pasta",
+      "Photography"
+    ],
+    "hasLikedCurrentUser": false
+  }
+]
